@@ -1,0 +1,114 @@
+/* General Page Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+form {
+    background: purple;
+    max-width: 500px;
+    width: 100%;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Fieldset and Legend Styling */
+fieldset {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding: 15px 20px;
+}
+
+legend {
+    font-weight: bold;
+    color: orange;
+    padding: 0 10px;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Input and Label Styling */
+label {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: red;
+    font-size: 0.9rem;
+}
+
+input[type="text"],
+input[type="date"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box; /* Ensures padding doesn't break width */
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #4A90E2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.2);
+}
+
+/* Radio Button Spacing */
+input[type="radio"] {
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+input[type="radio"] + label {
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+/* Button Group Styling */
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-right: 5px;
+}
+
+/* Submit Button */
+button[type="submit"] {
+    background-color: green;
+    color: rgb(199, 21, 21);
+}
+
+button[type="submit"]:hover {
+    background-color: rgb(47, 255, 116);
+}
+
+/* Reset Button */
+button[type="reset"] {
+    background-color: maroon;
+    color: green;
+}
+
+button[type="reset"]:hover {
+    background-color: goldenrod;
+}
+
+/* Cancel Button */
+button[type="button"] {
+    background-color: brown;
+    color: #3ce745;
+    border: 1px solid #e74c3c;
+}
+
+button[type="button"]:hover {
+    background-color: #3cb7e7;
+    color: red;
+}

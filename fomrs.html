@@ -1,0 +1,38 @@
+<form action="/submit-your-path" method="POST">
+    <link rel="stylesheet" href="forms.css">
+    <fieldset>
+        <legend>Personal Details</legend>
+        
+        <label for="fname">First Name:</label><br>
+        <input type="text" id="fname" name="firstname" placeholder="Brian" required>
+        <br><br>
+
+        <label for="lname">Last Name:</label><br>
+        <input type="text" id="lname" name="lastname" placeholder="Kano" required>
+        <br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="16/04/2004" id="dob" name="dob" required>
+    </fieldset>
+
+    <fieldset>
+        <legend>Gender</legend>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Feedback</legend>
+        <label for="opinion">Your opinion on "France Togetherness":</label><br>
+        <textarea id="opinion" name="opinion" rows="4" cols="50" placeholder="Share your thoughts..."></textarea>
+    </fieldset>
+
+    <div style="margin-top: 20px;">
+        <button type="submit">Submit Data</button>
+        <button type="reset">Clear Form</button>
+        <button type="button" onclick="window.history.back();">Cancel</button>
+    </div>
+</form>
